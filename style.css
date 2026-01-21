@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background:
+        linear-gradient(to right,
+            rgba(0, 0, 0, 0.85) 0%,
+            rgba(0, 0, 0, 0.4) 25%,
+            rgba(255, 255, 255, 0.15) 50%,
+            rgba(255, 255, 255, 0.6) 75%);
+    background-image: url("hero.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.navbar {
+    background-color: rgba(71, 68, 68, 0);
+    width: 100%;
+    height: 10vh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    justify-items: center;
+    align-items: center;
+    padding: 0 6em;
+    background: rgba(255, 255, 255, 0.027);
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(1px);
+}
+
+.navbar .nav_menu ul li {
+    display: inline-block;
+    padding: 0 3em;
+}
+
+.logo {
+    font-family: "Clicker Script", cursive;
+    color: white;
+    font-size: 3em;
+}
+
+.nav_menu ul li a {
+    font-family: "Playfair Display", serif;
+    color: white;
+    font-size: 1em;
+}
+
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+ .hero_content{
+    padding: 0 6em;
+    display: flex;
+    flex-direction: column;
+    height: 90%;
+    width: 35vw;
+    justify-content: center;
+ }
+
+ .hero_slog{
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: 1.5em;
+ }
+ .hero_main{
+    color: white;
+    font-family: "Clicker Script", cursive;
+    font-size: 15em;
+    font-weight: lighter;
+ }
+ main{
+    width: 100%;
+    height: 70vh;
+    padding: 0 6em;
+    box-sizing: border-box;
+
+ }
+
+ .page1{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+ }
+
+ .page1 .left{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: "Playfair Display", serif;
+ }
+
+ .page1 .right{
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+    width: 50%;
+    background-image: url(page1.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+ }
+
+ .left h1{
+    font-size: 4em;
+    color: rgba(68, 40, 8, 1);
+ }
+ .left p{
+    font-size: 1.8em;
+    color: rgba(68, 40, 8, 0.795);
+    font-weight: lighter;
+ }
+
+
+
+
